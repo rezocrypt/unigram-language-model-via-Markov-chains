@@ -1,0 +1,2 @@
+#!/bin/sh
+rm input.txt && dd if=Harry_Potter_complete_dataset.txt of=input.txt bs=1M count=2
